@@ -4,5 +4,5 @@
   <br>
   <b><i>WiggaKing</i></b>
   <br><br>
-  <a href="https://x.com/AJTraceyBTC" target="_blank">X</a> for updates
+  
 </div>
